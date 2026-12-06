@@ -1,0 +1,15 @@
+{
+  "name": "Abejas nativas sin aguijón · Resolución 1648 de 2026",
+  "short_name": "Abejas nativas",
+  "description": "Meliponicultura en Colombia: registro gratis, plazos, prohibiciones y derecho de petición. Biblioteca Legal Colombiana · Vibras Positivas HM.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#13301f",
+  "theme_color": "#13301f",
+  "lang": "es-CO",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
