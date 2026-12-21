@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-13T17:26:11-05:00",
+ "fecha": "2026-12-20T19:01:52-05:00",
  "fotos": [
   {
    "clave": "angelita",
@@ -10,16 +10,8 @@
    "fuente": "https://commons.wikimedia.org/wiki/File:Tetragonisca_angustula.JPG"
   },
   {
-   "clave": "melipona",
-   "archivo": "img/foto-2.jpg",
-   "titulo": "Melipona flavolineata.jpg",
-   "autor": "Julia Moning",
-   "licencia": "CC BY 4.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Melipona_flavolineata.jpg"
-  },
-  {
    "clave": "scaptotrigona",
-   "archivo": "img/foto-3.jpg",
+   "archivo": "img/foto-2.jpg",
    "titulo": "Scaptotrigona aff. postica (8280929384).jpg",
    "autor": "Alex Popovkin, Bahia, Brazil",
    "licencia": "CC BY 2.0",
@@ -27,7 +19,7 @@
   },
   {
    "clave": "nannotrigona",
-   "archivo": "img/foto-4.jpg",
+   "archivo": "img/foto-3.jpg",
    "titulo": "Nannotrigona melanocera.jpg",
    "autor": "portioid",
    "licencia": "CC BY 4.0",
@@ -35,11 +27,19 @@
   },
   {
    "clave": "miel",
-   "archivo": "img/foto-5.jpg",
+   "archivo": "img/foto-4.jpg",
    "titulo": "Mandaçaia (Melipona quadrifasciata), larvae discs and honey pots in nordestino style box.jpg",
    "autor": "Paczki sa nalepsze z dzemem",
    "licencia": "CC BY-SA 4.0",
    "fuente": "https://commons.wikimedia.org/wiki/File:Manda%C3%A7aia_(Melipona_quadrifasciata),_larvae_discs_and_honey_pots_in_nordestino_style_box.jpg"
+  },
+  {
+   "clave": "extra",
+   "archivo": "img/foto-5.jpg",
+   "titulo": "Meliponini Honey.jpg",
+   "autor": "Gaurav Dhwaj Khadka",
+   "licencia": "CC BY-SA 4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Meliponini_Honey.jpg"
   },
   {
    "clave": "extra",
