@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-28T02:07:16-05:00",
+ "fecha": "2026-12-28T12:59:32-05:00",
  "fotos": [
   {
    "clave": "angelita",
@@ -10,20 +10,12 @@
    "fuente": "https://commons.wikimedia.org/wiki/File:Tetragonisca_angustula.JPG"
   },
   {
-   "clave": "extra",
+   "clave": "melipona",
    "archivo": "img/foto-2.jpg",
-   "titulo": "Meliponini Honey.jpg",
-   "autor": "Gaurav Dhwaj Khadka",
-   "licencia": "CC BY-SA 4.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Meliponini_Honey.jpg"
-  },
-  {
-   "clave": "extra",
-   "archivo": "img/foto-3.jpg",
-   "titulo": "Arboreal stingless bee nest (Trigona sp.) Flores.jpg",
-   "autor": "Charles J. Sharp",
-   "licencia": "CC BY-SA 4.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Arboreal_stingless_bee_nest_(Trigona_sp.)_Flores.jpg"
+   "titulo": "Melipona flavolineata.jpg",
+   "autor": "Julia Moning",
+   "licencia": "CC BY 4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Melipona_flavolineata.jpg"
   }
  ]
 }
