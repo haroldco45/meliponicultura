@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-27T19:25:14-05:00",
+ "fecha": "2026-12-28T02:07:16-05:00",
  "fotos": [
   {
    "clave": "angelita",
@@ -12,10 +12,18 @@
   {
    "clave": "extra",
    "archivo": "img/foto-2.jpg",
-   "titulo": "Insects at Queen Sirikit Botanic Garden - Chiang Mai 2013 2482.jpg",
-   "autor": "User:Amada44",
+   "titulo": "Meliponini Honey.jpg",
+   "autor": "Gaurav Dhwaj Khadka",
    "licencia": "CC BY-SA 4.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Insects_at_Queen_Sirikit_Botanic_Garden_-_Chiang_Mai_2013_2482.jpg"
+   "fuente": "https://commons.wikimedia.org/wiki/File:Meliponini_Honey.jpg"
+  },
+  {
+   "clave": "extra",
+   "archivo": "img/foto-3.jpg",
+   "titulo": "Arboreal stingless bee nest (Trigona sp.) Flores.jpg",
+   "autor": "Charles J. Sharp",
+   "licencia": "CC BY-SA 4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Arboreal_stingless_bee_nest_(Trigona_sp.)_Flores.jpg"
   }
  ]
 }
