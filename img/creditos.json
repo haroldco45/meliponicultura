@@ -1,21 +1,29 @@
 {
- "fecha": "2026-12-28T12:59:32-05:00",
+ "fecha": "2026-12-28T20:33:18-05:00",
  "fotos": [
   {
-   "clave": "angelita",
+   "clave": "nannotrigona",
    "archivo": "img/foto-1.jpg",
-   "titulo": "Tetragonisca angustula.JPG",
-   "autor": "Bibafu",
-   "licencia": "CC BY-SA 3.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Tetragonisca_angustula.JPG"
+   "titulo": "Nannotrigona melanocera.jpg",
+   "autor": "portioid",
+   "licencia": "CC BY 4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Nannotrigona_melanocera.jpg"
   },
   {
-   "clave": "melipona",
+   "clave": "miel",
    "archivo": "img/foto-2.jpg",
-   "titulo": "Melipona flavolineata.jpg",
-   "autor": "Julia Moning",
-   "licencia": "CC BY 4.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Melipona_flavolineata.jpg"
+   "titulo": "Mandaçaia (Melipona quadrifasciata), larvae discs and honey pots in nordestino style box.jpg",
+   "autor": "Paczki sa nalepsze z dzemem",
+   "licencia": "CC BY-SA 4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Manda%C3%A7aia_(Melipona_quadrifasciata),_larvae_discs_and_honey_pots_in_nordestino_style_box.jpg"
+  },
+  {
+   "clave": "extra",
+   "archivo": "img/foto-3.jpg",
+   "titulo": "Arboreal stingless bee nest (Trigona sp.) Flores.jpg",
+   "autor": "Charles J. Sharp",
+   "licencia": "CC BY-SA 4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Arboreal_stingless_bee_nest_(Trigona_sp.)_Flores.jpg"
   }
  ]
 }
